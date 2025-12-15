@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <!--Author: Bailey Walden-->
+        <meta charset="utf-8">
+        <meta name="description" content="A Kendamanomics trick archive for searching tricks and tricklists.">
+        <meta name="keywords" content="kendama, juggling, tricks, tricklists, Kendamanomics, skill toys">
+        <meta name="viewport" content="width=device-width">
+        <title>Kendamanomics Trick Finder</title>
+        <link rel="stylesheet" href="styles/main.css?v=1">
+        <link rel="stylesheet" href="styles/print.css?v=1" media="print">
+        <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Anta&display=swap">
+    </head>
+    <body>
+        <header>
+            <nav>
+                <ul>
+                    <li>
+                        <span id="hamburger">☰</span>
+                        <ul>
+                            <li id="current"><a href="#">Search</a></li>
+                            <li><a href="randomizer.html">Randomizer</a></li>
+                            <li><a href="favorites.html">Favorites</a></li>
+                            <li><a href="tricklists.html">Tricklists</a></li>
+                            <li><a href="feedback.html">Feedback</a></li>
+                        </ul>  
+                    </li>
+                </ul>  
+            </nav>
+        </header>
+        <main>
+            <h1>Kendamanomics Trick Finder</h1>
+            <img id="site-logo"src="images/nomics-search-logo.jpg" alt="nomics search logo"> 
+            <label for="search">
+                Search for any trick from the Kendamanomics app <br>
+            </label>
+            <input type="text" id="search" placeholder='Search "big cup"'>
+            <p id="results"></p>
+
+            <!-- Fuse.js for fuzzy search -->
+            <script src="https://cdn.jsdelivr.net/npm/fuse.js@6.6.2/dist/fuse.min.js"></script>
+            
+            <script src="js/filter-tricks.js"></script>
+            <script src="js/scripts.js"></script>
+            
+        </main>
+        <footer>
+            <section>
+                Contact email: kendamanomicstrickfinder@gmail.com
+            </section>
+        </footer>
+    </body>
+</html>

@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+
+<html lang="en">
+    <head>
+        <!--Author: Bailey Walden-->
+        <meta charset="utf-8">
+        <meta name="description" content="A Kendamanomics trick archive for searching tricks and tricklists.">
+        <meta name="keywords" content="kendama, juggling, tricks, tricklists, Kendamanomics, skill toys">
+        <meta name="viewport" content="width=device-width">
+        <title>Kendamanomics Trick Finder</title>
+        <link rel="stylesheet" href="styles/main.css?v=1">
+        <link rel="stylesheet" href="styles/print.css?v=1" media="print">
+        <link  rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Anta&display=swap">
+    </head>
+    <body>
+        <header>
+            <nav>
+                <ul>
+                    <li> 
+                        <span id="hamburger">☰</span>
+                        <ul>
+                            <li><a href="index.html">Search</a></li>
+                            <li><a href="randomizer.html">Randomizer</a></li>
+                            <li><a href="favorites.html">Favorites</a></li>
+                            <li><a href="tricklists.html">Tricklists</a></li>
+                            <li id="current"><a href="#">Feedback</a></li>
+                        </ul>
+                    </li>
+                </ul>    
+            </nav>
+        </header>
+        <main>
+            <section>
+                <h4>Please provide your name, email and a brief message about any issues you encountered or anything you would like to see added to the website.</h4><br>
+                
+                <!--Form confirmation is handled by FormSubmit and directly sent to a personal email-->
+
+                <!--CHANGE FORM ACTION TO A JS FORM EVENT to meet final project requirement-->
+                <form action="https://formsubmit.co/kendamanomicstrickfinder@gmail.com" method="POST"> 
+
+                    <label for="name">Name:</label>
+                    <input type="text" name="name" id="name" required><br>
+
+                    <label for="email">Email:</label>
+                    <input type="email" name="email" id="email" required><br>
+
+                    <label for="message">Message:</label>
+                    <textarea id="message" name="message" wrap="soft" required></textarea>
+
+                    <button type="submit">Submit</button> 
+                </form>
+            </section>
+            <script src="js/scripts.js"></script>
+        </main>
+        <footer>
+            <section>
+                Contact email: kendamanomicstrickfinder@gmail.com
+            </section>
+        </footer>
+    </body>
+</html>
